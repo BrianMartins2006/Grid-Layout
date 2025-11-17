@@ -1,0 +1,109 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #ffffff;
+}
+
+.logo img {
+    width: 120px;
+    margin: 15px auto 25px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 90%;
+    margin: 0 auto 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-carro {
+    background: #111;
+    color: #fff;
+    border-radius: 6px;
+    border: 1px solid #333;
+    display: flex;  
+    box-shadow: 0 0 8px rgba(0,0,0,0.3);
+    padding-bottom: 20px; 
+}
+
+
+.card-img {
+    margin-top: 0;
+    border-radius: 4px;
+    width: 180px; 
+    height: 120px;
+    object-fit: cover; 
+    border: 2px solid white;
+}
+
+
+.valor {
+    font-size: 18px;
+    margin: 18px 0 10px 0;
+    padding-left: 15px;
+}
+
+.valor span {
+    color: #febe01;
+    font-weight: bold;
+}
+
+.card-carro p {
+    padding: 0 15px;
+    line-height: 22px;
+}
+
+.card-carro strong,
+.destaque {
+    color: #febe01;
+}
+
+.card-information {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.btn {
+    background: #febe01;
+    color: #332200;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 14px 15px 0;
+}
+
+#logo{
+    border-radius: 50px; 
+    width: 70px;
+    height: 70px;
+    padding-bottom: 0; 
+    border: none; 
+}
+
+nav ul {
+    list-style: none; 
+    display: flex;
+    gap: 10px; 
+    margin: 0;
+    padding: 0;
+}
+
+nav li a {
+    display: block;
+    background-color: #9A9A31; 
+    color: white; 
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+nav li a:hover {
+    background-color: #b0b040;
+}
